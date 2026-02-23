@@ -1,5 +1,5 @@
 # AI Generated Art
-This project allows users to generate AI artwork through a web interface. By utilizing advanced machine learning models, the app takes input prompts or parameters and processes them through a backend server to create unique pieces of art. The app provides both frontend and backend components for seamless interaction and the generation of AI-generated art.
+This project allows users to generate AI artwork through a web interface. The app takes input prompts or parameters and processes them through a backend server to create unique pieces of art. The app provides both frontend and backend components for seamless interaction and the generation of AI-generated art.
 
 ## Features
 - Web-based user interface for generating AI artwork.
